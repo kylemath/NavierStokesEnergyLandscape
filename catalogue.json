@@ -1,0 +1,11 @@
+{
+  "id": "NavierStokesEnergyLandscape",
+  "title": "NavierStokesEnergyLandscape",
+  "oneLiner": "Investigation into the Navier Stokes problem",
+  "demoUrl": "https://github.com/kylemath/NavierStokesEnergyLandscape",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/NavierStokesEnergyLandscape/main/screenshot.png",
+  "kind": "project",
+  "categories": [],
+  "tags": [],
+  "status": "published"
+}
